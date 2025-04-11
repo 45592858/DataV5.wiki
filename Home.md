@@ -2,6 +2,11 @@
 
 Let's **simplify** database migrations, data initialization, and data management with full control for developers.
 
+<p align="center">
+<a href="https://github.com/45592858/DataV5/wiki/home_zh"><b>中文</b></a> 
+</p>
+
+
 ## About this project
 
 - It depends on Node.js and [Prisma](https://github.com/prisma/prisma), the next-generation ORM for Node.js.
